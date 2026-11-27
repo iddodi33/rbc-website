@@ -222,6 +222,81 @@
           { "kit": 94, "pts": 2 }
         ]
       }
+    },
+    {
+      "division": "d6",
+      "round": 6,
+      "date": "2026-11-27",
+      "time": "19:10",
+      "venue": "Alexandra College",
+      "opponent": "Killester BC",
+      "home": true,
+      "verified": true,
+      "quarters": {
+        "opponent": [10, 17, 17, 17],
+        "rbc": [17, 15, 13, 20]
+      },
+      "final": { "opponent": 61, "rbc": 65 },
+      "boxscore": {
+        "rbc": [
+          { "kit": 6,  "player": "Ciarán Darcy",   "pts": 16 },
+          { "kit": 32, "player": "Adam Boardman",  "pts": 12 },
+          { "kit": 18, "player": "Daniel Logan",   "pts": 11 },
+          { "kit": 21, "player": "Fergal Dunne",   "pts": 6 },
+          { "kit": 30, "player": "Josh Ramsden",   "pts": 5 },
+          { "kit": 25, "player": "Hugo Brandão",   "pts": 4 },
+          { "kit": 14, "player": "David Fennelly", "pts": 4 },
+          { "kit": 2,  "player": "Robbie Morley",  "pts": 3 },
+          { "kit": 11, "player": "Kieran Morley",  "pts": 2 },
+          { "kit": 16, "player": "Phil Ellison",   "pts": 2 }
+        ],
+        "opponent": [
+          { "kit": 10, "pts": 15 },
+          { "kit": 33, "pts": 15 },
+          { "kit": 8,  "pts": 14 },
+          { "kit": 5,  "pts": 5 },
+          { "kit": 11, "pts": 4 },
+          { "kit": 31, "pts": 4 },
+          { "kit": 1,  "pts": 2 },
+          { "kit": 7,  "pts": 2 }
+        ]
+      }
+    },
+    {
+      "division": "d4",
+      "round": 7,
+      "date": "2026-11-27",
+      "time": "20:40",
+      "venue": "Alexandra College",
+      "opponent": "Dublin Lions",
+      "home": true,
+      "verified": true,
+      "quarters": {
+        "opponent": [13, 15, 12, 17],
+        "rbc": [22, 20, 9, 11]
+      },
+      "final": { "opponent": 57, "rbc": 62 },
+      "boxscore": {
+        "rbc": [
+          { "kit": 34, "player": "Peter Morris",         "pts": 15 },
+          { "kit": 35, "player": "Kevin Stanton",        "pts": 14 },
+          { "kit": 26, "player": "Gabriel Verri",        "pts": 9 },
+          { "kit": 5,  "player": "Igor Grkavac",         "pts": 7 },
+          { "kit": 19, "player": "Ante Grebesa",         "pts": 6 },
+          { "kit": 17, "player": "Christian D'Virgilio", "pts": 5 },
+          { "kit": 27, "player": "Lee Murphy",           "pts": 4 },
+          { "kit": 29, "player": "Liam Jury",            "pts": 2 }
+        ],
+        "opponent": [
+          { "kit": 9,  "pts": 16 },
+          { "kit": 14, "pts": 12 },
+          { "kit": 5,  "pts": 8 },
+          { "kit": 17, "pts": 8 },
+          { "kit": 10, "pts": 6 },
+          { "kit": 2,  "pts": 6 },
+          { "kit": 8,  "pts": 1 }
+        ]
+      }
     }
   ]
 }
